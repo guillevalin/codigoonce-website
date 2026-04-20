@@ -14,7 +14,7 @@ export const t = {
       brand: 'Codigo Once',
       services: 'Services',
       how: 'How we work',
-      clients: 'Clients',
+      clients: 'Work',
       contact: 'Contact',
       switchLang: 'ES',
       switchLangHref: '/es/',
@@ -78,8 +78,8 @@ export const t = {
       ],
     },
     clients: {
-      label: '03 — Clients',
-      title: 'Currently building with',
+      label: '03 — Work',
+      title: 'What we are building right now',
       items: [
         {
           name: 'dcSpark',
@@ -92,15 +92,22 @@ export const t = {
           name: 'AgentLayer',
           tag: 'Enterprise AI',
           copy:
-            'Engineering partner on AgentLayer — we build certified AI agents for enterprise teams, delivered through a curated marketplace. We ship the agents, the certification pipeline, and the platform that runs them.',
+            'Engineering partner on AgentLayer — an enterprise-ready marketplace of certified AI agents for concrete business outcomes: competitive intelligence, financial audit, lead generation, ticketing, logistics tracking. We build the agents and integrate them with ERP, CRM, and data warehouses without breaking existing workflows — measured by ROI, not hype.',
           url: 'https://agentlayer.cl',
         },
         {
           name: 'Midnight City',
-          tag: 'Gaming · Web3',
+          tag: 'AI simulation',
           copy:
-            'Technology partner for Midnight City — a Web3 gaming experience.',
-          url: 'https://play.midnight.city',
+            'Technology partner for Midnight City — a dynamic 2D AI simulation platform where users explore stories, characters, and locations brought to life by AI.',
+          url: 'https://midnight.city',
+        },
+        {
+          name: 'Threshold',
+          tag: 'In-house',
+          copy:
+            'Our own product. An AI running coach that uses Strava training and Oura recovery data as context to give runners adaptive, day-to-day guidance instead of static plans.',
+          url: 'https://threshold.codigoonce.com',
         },
       ],
     },
@@ -154,7 +161,7 @@ export const t = {
       brand: 'Codigo Once',
       services: 'Servicios',
       how: 'Cómo trabajamos',
-      clients: 'Clientes',
+      clients: 'Trabajo',
       contact: 'Contacto',
       switchLang: 'EN',
       switchLangHref: '/',
@@ -218,8 +225,8 @@ export const t = {
       ],
     },
     clients: {
-      label: '03 — Clientes',
-      title: 'Construyendo actualmente con',
+      label: '03 — Trabajo',
+      title: 'Lo que estamos construyendo ahora',
       items: [
         {
           name: 'dcSpark',
@@ -232,15 +239,22 @@ export const t = {
           name: 'AgentLayer',
           tag: 'IA empresarial',
           copy:
-            'Partner de ingeniería en AgentLayer — construimos agentes de IA certificados para equipos empresariales, distribuidos a través de un marketplace curado. Entregamos los agentes, el pipeline de certificación y la plataforma que los ejecuta.',
+            'Partner de ingeniería en AgentLayer — un marketplace de agentes de IA listos para empresa, certificados para resultados de negocio concretos: inteligencia competitiva, auditoría financiera, lead generation, ticketing, tracking de despachos. Construimos los agentes e integramos con ERP, CRM y data warehouses sin romper los flujos actuales — medidos por ROI, no por hype.',
           url: 'https://agentlayer.cl',
         },
         {
           name: 'Midnight City',
-          tag: 'Gaming · Web3',
+          tag: 'Simulación IA',
           copy:
-            'Partner tecnológico de Midnight City — una experiencia de gaming Web3.',
-          url: 'https://play.midnight.city',
+            'Partner tecnológico de Midnight City — una plataforma dinámica de simulación 2D donde los usuarios exploran historias, personajes y lugares cobrados vida por IA.',
+          url: 'https://midnight.city',
+        },
+        {
+          name: 'Threshold',
+          tag: 'Producto propio',
+          copy:
+            'Nuestro propio producto. Un coach de running con IA que usa tus entrenamientos de Strava y datos de recuperación de Oura como contexto para entregar guía adaptativa día a día, en vez de planes estáticos.',
+          url: 'https://threshold.codigoonce.com',
         },
       ],
     },
