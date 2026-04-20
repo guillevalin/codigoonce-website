@@ -90,9 +90,9 @@ export const t = {
         },
         {
           name: 'AgentLayer',
-          tag: 'AI agents',
+          tag: 'Enterprise AI',
           copy:
-            'Engineering partner on AgentLayer — an AI agent platform.',
+            'Engineering partner on AgentLayer — we build certified AI agents for enterprise teams, delivered through a curated marketplace. We ship the agents, the certification pipeline, and the platform that runs them.',
           url: 'https://agentlayer.cl',
         },
         {
@@ -230,9 +230,9 @@ export const t = {
         },
         {
           name: 'AgentLayer',
-          tag: 'Agentes de IA',
+          tag: 'IA empresarial',
           copy:
-            'Partner de ingeniería en AgentLayer — una plataforma de agentes de IA.',
+            'Partner de ingeniería en AgentLayer — construimos agentes de IA certificados para equipos empresariales, distribuidos a través de un marketplace curado. Entregamos los agentes, el pipeline de certificación y la plataforma que los ejecuta.',
           url: 'https://agentlayer.cl',
         },
         {
