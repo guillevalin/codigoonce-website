@@ -1,0 +1,25 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const s = t[lang].services;
+---
+
+<section id="services">
+  <div class="container">
+    <span class="section-label">{s.label}</span>
+    <h2 class="section-title">{s.title}</h2>
+    <div class="services-grid">
+      {s.items.map((item) => (
+        <article class="service-card">
+          <h3>{item.title}</h3>
+          <p>{item.copy}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

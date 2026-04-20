@@ -1,0 +1,31 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const c = t[lang].clients;
+---
+
+<section id="clients">
+  <div class="container">
+    <span class="section-label">{c.label}</span>
+    <h2 class="section-title">{c.title}</h2>
+    <div class="clients">
+      {c.items.map((item) => (
+        <article class="client-card">
+          <div class="client-head">
+            <h3 class="client-name">{item.name}</h3>
+            <span class="client-tag">{item.tag}</span>
+          </div>
+          <p>{item.copy}</p>
+          <a class="client-link" href={item.url} target="_blank" rel="noopener">
+            {item.url.replace('https://', '')} →
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

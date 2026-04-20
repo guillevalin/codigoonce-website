@@ -1,0 +1,24 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const c = t[lang].contact;
+---
+
+<section id="contact" style="border-top: none; padding-top: 0;">
+  <div class="container">
+    <div class="contact">
+      <span class="section-label">{c.label}</span>
+      <h2>{c.title}</h2>
+      <p>{c.copy}</p>
+      <div class="contact-ctas">
+        <a class="btn btn-primary" href={`mailto:${c.cta}`}>{c.cta}</a>
+        <a class="btn" href={c.linkedinHref} target="_blank" rel="noopener">{c.linkedin}</a>
+      </div>
+    </div>
+  </div>
+</section>

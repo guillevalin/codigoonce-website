@@ -1,0 +1,25 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const i = t[lang].industries;
+---
+
+<section id="industries">
+  <div class="container">
+    <span class="section-label">{i.label}</span>
+    <h2 class="section-title">{i.title}</h2>
+    <div class="industries">
+      {i.items.map((item) => (
+        <div class="industry">
+          <h3>{item.title}</h3>
+          <p>{item.copy}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

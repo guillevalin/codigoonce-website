@@ -1,0 +1,22 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const h = t[lang].hero;
+---
+
+<header class="hero">
+  <div class="container hero-inner">
+    <div class="hero-eyebrow">{h.eyebrow}</div>
+    <h1 class="hero-headline" set:html={h.headline.replace(/ship/i, (m) => `<em>${m}</em>`)} />
+    <p class="hero-lede">{h.lede}</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="#contact">{h.primary}</a>
+      <a class="btn" href="#clients">{h.secondary}</a>
+    </div>
+  </div>
+</header>

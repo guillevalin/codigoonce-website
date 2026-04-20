@@ -1,0 +1,27 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const n = t[lang].nav;
+const homeHref = lang === 'en' ? '/' : '/es/';
+---
+
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href={homeHref} class="nav-brand">
+      <span class="nav-brand-mark">C11</span>
+      <span>{n.brand}</span>
+    </a>
+    <div class="nav-links">
+      <a href="#services">{n.services}</a>
+      <a href="#how">{n.how}</a>
+      <a href="#clients">{n.clients}</a>
+      <a href={n.switchLangHref} class="lang-toggle">{n.switchLang}</a>
+      <a href="#contact" class="nav-cta">{n.contact}</a>
+    </div>
+  </div>
+</nav>

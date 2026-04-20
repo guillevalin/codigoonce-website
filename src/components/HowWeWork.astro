@@ -1,0 +1,26 @@
+---
+import { t, type Lang } from '../i18n/content';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const h = t[lang].how;
+---
+
+<section id="how">
+  <div class="container">
+    <span class="section-label">{h.label}</span>
+    <h2 class="section-title">{h.title}</h2>
+    <div class="steps">
+      {h.steps.map((step) => (
+        <div class="step">
+          <div class="step-n">{step.n}</div>
+          <h3>{step.title}</h3>
+          <p>{step.copy}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
