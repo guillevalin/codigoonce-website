@@ -1,48 +1,19 @@
-# Codigo Once — codigoonce.com
+# Código Once
 
-Marketing site for Codigo Once, a technology consultancy. Static, bilingual (EN/ES), deployed to Cloudflare Pages.
+Astro generates English at `/` and Spanish at `/es/`. Run `npm ci`, then `npm run dev`. Run `npm run build` and `npm run preview` for a production preview. Cloudflare Pages serves `dist/` and applies `public/_headers`.
 
-## Stack
+## Content and brand
 
-- [Astro](https://astro.build) — static output, zero client JS by default
-- Inter (via Google Fonts)
-- Plain CSS with design tokens (`src/styles/global.css`)
+Edit both locales in `src/i18n/content.ts`. The logos link to matching project descriptions. Each project ID must match its SVG name in `public/projects` and the keys in both translations. Threshold has no live link.
 
-## Develop
+The full wordmarks and square badge are in `public/brand`. Use `public/favicon.svg` for the mark alone. The Andes illustration was generated for the brand. The portrait comes from the AgentLayer team page. Project marks come from the corresponding project websites.
 
-```bash
-npm install
-npm run dev       # http://localhost:4321
-```
+## AgentLayer
 
-## Build
+`src/components/AgentChat.astro` uses the public Chat Web embed for codigoonce.agentlayer.cl. The existing ec_pk_ identifier is intended for browsers. To rotate it, set `PUBLIC_AGENTLAYER_WIDGET_KEY` at build time. Never put a private key in the site.
 
-```bash
-npm run build     # → ./dist
-npm run preview
-```
+The component configures the widget locally so the greeting and quick replies follow the page language. AgentLayer manages responses, forms and tickets. The ticket confirmation and status page can be in Spanish. The widget stores the browser ID for the tab. Opening chat does not send a question. Selecting a quick reply sends it immediately. Use the dashboard to restrict allowed origins to production and any authorized test hosts.
 
-## Deploy (Cloudflare Pages)
+## Release checks
 
-- Build command: `npm run build`
-- Output dir: `dist`
-- Custom domains configured in `wrangler.toml`
-
-## Structure
-
-```
-src/
-├── layouts/Base.astro          # html/head, meta, OG, JSON-LD (Organization)
-├── components/                 # Nav, Hero, Services, HowWeWork, Clients, Industries, Contact, Footer
-├── i18n/content.ts             # EN + ES copy
-├── pages/index.astro           # EN (/)
-└── pages/es/index.astro        # ES (/es/)
-```
-
-## Editing content
-
-All copy lives in `src/i18n/content.ts`. To add a new client, edit `t.en.clients.items` and `t.es.clients.items`.
-
-## i18n
-
-Two statically generated routes: `/` (EN) and `/es/` (ES). Toggle in the nav is a plain link — no client-side JS.
+Check the page and project links in each language, at desktop and mobile widths. Check the chat launcher, close button and email fallback. The chat service is live even in local previews. Obtain approval before creating a test ticket.

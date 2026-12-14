@@ -1,27 +1,52 @@
 ---
 import { t, type Lang } from '../i18n/content';
-
-interface Props {
-  lang: Lang;
-}
-
+import Icon from './Icon.astro';
+interface Props { lang: Lang }
 const { lang } = Astro.props;
 const n = t[lang].nav;
-const homeHref = lang === 'en' ? '/' : '/es/';
 ---
-
-<nav class="nav">
-  <div class="container nav-inner">
-    <a href={homeHref} class="nav-brand">
-      <span class="nav-brand-mark">C11</span>
-      <span>{n.brand}</span>
-    </a>
-    <div class="nav-links">
+<a class="skip" href="#main">{n.skip}</a>
+<nav class="nav" aria-label={n.label}>
+  <div class="wrap nav-inner">
+    <a href="#top"><img class="wordmark" src="/brand/logo-reverse.svg" alt="Código Once" width="407" height="56" /></a>
+    <div class="nav-links" id="nav-links">
       <a href="#services">{n.services}</a>
-      <a href="#how">{n.how}</a>
       <a href="#clients">{n.clients}</a>
-      <a href={n.switchLangHref} class="lang-toggle">{n.switchLang}</a>
-      <a href="#contact" class="nav-cta">{n.contact}</a>
+      <a href="#how">{n.how}</a>
+      <a href="#about">{n.about}</a>
+      <a class="mobile-contact" href="#contact">{n.contact}</a>
     </div>
+    <div class="lang" role="group" aria-label={n.lang}>
+      <a href="/" lang="en" hreflang="en" aria-current={lang === 'en' ? 'page' : undefined}>EN</a>
+      <span aria-hidden="true">/</span>
+      <a href="/es/" lang="es" hreflang="es" aria-current={lang === 'es' ? 'page' : undefined}>ES</a>
+    </div>
+    <a class="button contact-link" href="#contact">{n.contact}<Icon name="diagonal" size={16}/></a>
+    <button class="toggle" hidden aria-label={n.label} aria-controls="nav-links" aria-expanded="false"><Icon name="menu" size={25}/><Icon name="close" size={25}/></button>
   </div>
 </nav>
+<script>
+  const nav = document.querySelector('.nav')!;
+  const toggle = nav.querySelector('button')!;
+  const setMenu = (open: boolean) => {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.classList.toggle('open', open);
+  };
+  toggle.hidden = false;
+  toggle.onclick = () => {
+    setMenu(!nav.classList.contains('open'));
+    if (nav.classList.contains('open')) nav.querySelector<HTMLAnchorElement>('.nav-links a')?.focus();
+  };
+  document.addEventListener('click', (event) => {
+    if (!toggle.contains(event.target as Node)) setMenu(false);
+  });
+  nav.addEventListener('focusout', event => {
+    if (event instanceof FocusEvent && !nav.contains(event.relatedTarget as Node)) setMenu(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && nav.classList.contains('open')) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+</script>

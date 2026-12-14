@@ -1,22 +1,24 @@
 ---
 import { t, type Lang } from '../i18n/content';
-
-interface Props {
-  lang: Lang;
-}
-
+import Icon from './Icon.astro';
+import Nav from './Nav.astro';
+interface Props { lang: Lang }
 const { lang } = Astro.props;
 const h = t[lang].hero;
 ---
-
-<header class="hero">
-  <div class="container hero-inner">
-    <div class="hero-eyebrow">{h.eyebrow}</div>
-    <h1 class="hero-headline" set:html={h.headline.replace(/ship/i, (m) => `<em>${m}</em>`)} />
-    <p class="hero-lede">{h.lede}</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="#contact">{h.primary}</a>
-      <a class="btn" href="#clients">{h.secondary}</a>
+<header class="hero" id="top">
+  <picture>
+    <source media="(max-width: 700px)" srcset="/images/andes-small.webp" />
+    <img src="/images/andes.webp" width="1920" height="819" alt="" loading="eager" fetchpriority="high" />
+  </picture>
+  <Nav lang={lang} />
+  <div class="wrap hero-inner" id="main">
+    <h1>{h.lines[0]}<br />{h.lines[1]}<span>.</span></h1>
+    <p>{h.lede}</p>
+    <div class="actions">
+      <a class="button primary" href="#contact" data-chat><Icon name="chat" size={22}/>{h.primary}</a>
+      <a class="button secondary" href="#clients">{h.secondary}<Icon name="down" size={18}/></a>
     </div>
   </div>
+  <div class="wrap location"><Icon name="pin" size={16}/> Santiago, Chile</div>
 </header>

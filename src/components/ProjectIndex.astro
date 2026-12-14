@@ -1,0 +1,15 @@
+---
+import { projects, t, type Lang } from '../i18n/content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+---
+<nav class="project-index" aria-label={t[lang].hero.index}>
+  <div class="wrap">
+    {projects.map(({id, name}) => (
+      <a href={'#'+id} class={id} aria-label={name + ' · ' + t[lang].work.more}>
+        <img src={'/projects/'+id+'.svg'} alt="" />
+        {(id === 'modelhum' || id === 'agentlayer') && name}
+      </a>
+    ))}
+  </div>
+</nav>

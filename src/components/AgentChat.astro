@@ -1,0 +1,91 @@
+---
+import { t, type Lang } from '../i18n/content';
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = t[lang].chat;
+// AgentLayer issues this public widget identifier for the website embed.
+const widgetKey = import.meta.env.PUBLIC_AGENTLAYER_WIDGET_KEY || 'ec_pk_zVFlws8PQ6Vjdt0DETQaelQmh56iHRBO';
+if (!/^ec_pk_[a-zA-Z0-9_-]+$/.test(widgetKey)) throw new Error('Expected an AgentLayer public widget key.');
+---
+<script is:inline async src="https://codigoonce.agentlayer.cl/api/agents/agentlayer/embedded-chat/public/widget.js?v=100"
+  id="agentlayer-widget" data-key={widgetKey} data-settings="attributes"
+  data-accent="#ff982e" data-accent-foreground="#102331" data-title={c.title}
+  data-subtitle={c.subtitle} data-launcher-label={c.label}
+  data-launcher-icon="chat" data-launcher-icon-only="true" data-launcher-size="medium"
+  data-placeholder={c.placeholder} data-welcome={c.welcome}
+  data-quick-replies={c.replies} data-thinking-labels={c.thinking}
+  data-audio="false" data-attachments="none" data-remember-visitor="false"></script>
+<script>
+  // Widget v100 has no locale option. Only translate its controls, never conversation content.
+  if (document.documentElement.lang === 'en') {
+    const labels = new Map([
+      ['Respuestas rápidas', 'Quick replies'], ['Asistente virtual', 'AI assistant'],
+      ['Más opciones', 'More options'], ['Cerrar', 'Close'], ['Mensaje', 'Message'],
+      ['Enviar mensaje', 'Send message'], ['Mensajes de la conversación', 'Conversation'],
+      ['Opciones de la conversación', 'Chat options'], ['Expandir ventana', 'Expand window'],
+      ['Volver al tamaño normal', 'Restore window'], ['Descargar conversación', 'Download chat'],
+      ['Terminar conversación', 'End chat'], ['Sistema', 'System'],
+    ]);
+    const translateControls = () => {
+      const root = document.querySelector('.agentlayer-ec-root');
+      if (!root) return;
+      const update = () => {
+        root.querySelectorAll('.agentlayer-ec-sender, .agentlayer-ec-menu-item span, .agentlayer-ec-chips-label').forEach(node => {
+          const label = labels.get(node.textContent ?? '');
+          if (label) node.textContent = label;
+        });
+        root.querySelectorAll('button, textarea, [role="log"], [role="menu"]').forEach(node => {
+          for (const attr of ['aria-label', 'title']) {
+            const label = labels.get(node.getAttribute(attr) ?? '');
+            if (label) node.setAttribute(attr, label);
+          }
+        });
+        root.querySelectorAll<HTMLElement>('.agentlayer-ec-day-separator').forEach(day => {
+          const date = new Date(day.dataset.timelineDayKey + 'T12:00:00');
+          if (Number.isNaN(date.valueOf())) return;
+          const label = date.toLocaleDateString('en', {dateStyle: 'long'});
+          if (day.textContent !== label) {
+            day.textContent = label;
+            day.setAttribute('aria-label', label);
+          }
+        });
+      };
+      update();
+      new MutationObserver(update).observe(root, { childList: true, subtree: true });
+    };
+    if (document.readyState === 'complete') translateControls();
+    else window.addEventListener('load', translateControls, {once: true});
+  }
+
+  // The embed owns conversations and tickets. All entry points open the same panel.
+  const launcher = () => document.querySelector<HTMLButtonElement>('.agentlayer-ec-fab');
+  const error = document.querySelector<HTMLElement>('#chat-error')!;
+  const openChat = () => {
+    const button = launcher();
+    if (!button) {
+      error.hidden = false;
+      location.hash = 'contact';
+      return;
+    }
+    error.hidden = true;
+    if (button.dataset.open !== 'true') button.click();
+    else document.querySelector<HTMLTextAreaElement>('.agentlayer-ec-panel textarea')?.focus();
+  };
+  document.querySelectorAll<HTMLAnchorElement>('[data-chat]').forEach(link => {
+    link.onclick = (event) => {
+      event.preventDefault();
+      if (launcher() || document.readyState === 'complete') openChat();
+      else {
+        link.setAttribute('aria-busy', 'true');
+        const finish = () => {
+          clearTimeout(timeout);
+          window.removeEventListener('load', finish);
+          link.removeAttribute('aria-busy');
+          openChat();
+        };
+        const timeout = window.setTimeout(finish, 3500);
+        window.addEventListener('load', finish);
+      }
+    };
+  });
+</script>

@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-14T23:55:24.803Z",
+  "title": "Design System: Código Once",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#102331",
+        "tonalRamp": [
+          "oklch(15% 0.0084 242.2)",
+          "oklch(26% 0.0172 242.2)",
+          "oklch(38% 0.0264 242.2)",
+          "oklch(49% 0.0344 242.2)",
+          "oklch(61% 0.0366 242.2)",
+          "oklch(72% 0.0348 242.2)",
+          "oklch(84% 0.0201 242.2)",
+          "oklch(95% 0.0059 242.2)"
+        ]
+      },
+      "body": {
+        "role": "neutral",
+        "displayName": "Slate",
+        "canonical": "#455666",
+        "tonalRamp": [
+          "oklch(15% 0.0078 247.0)",
+          "oklch(26% 0.0159 247.0)",
+          "oklch(38% 0.0244 247.0)",
+          "oklch(49% 0.0318 247.0)",
+          "oklch(61% 0.0338 247.0)",
+          "oklch(72% 0.0321 247.0)",
+          "oklch(84% 0.0186 247.0)",
+          "oklch(95% 0.0054 247.0)"
+        ]
+      },
+      "night": {
+        "role": "neutral",
+        "displayName": "Midnight blue",
+        "canonical": "#05192c",
+        "tonalRamp": [
+          "oklch(15% 0.0106 249.1)",
+          "oklch(26% 0.0217 249.1)",
+          "oklch(38% 0.0333 249.1)",
+          "oklch(49% 0.0434 249.1)",
+          "oklch(61% 0.0462 249.1)",
+          "oklch(72% 0.0439 249.1)",
+          "oklch(84% 0.0254 249.1)",
+          "oklch(95% 0.0074 249.1)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Orange",
+        "canonical": "#ff982e",
+        "tonalRamp": [
+          "oklch(15% 0.0380 60.5)",
+          "oklch(26% 0.0776 60.5)",
+          "oklch(38% 0.1189 60.5)",
+          "oklch(49% 0.1552 60.5)",
+          "oklch(61% 0.1651 60.5)",
+          "oklch(72% 0.1568 60.5)",
+          "oklch(84% 0.0908 60.5)",
+          "oklch(95% 0.0264 60.5)"
+        ]
+      },
+      "copper": {
+        "role": "primary",
+        "displayName": "Copper",
+        "canonical": "#b04d00",
+        "tonalRamp": [
+          "oklch(15% 0.0339 47.8)",
+          "oklch(26% 0.0693 47.8)",
+          "oklch(38% 0.1061 47.8)",
+          "oklch(49% 0.1385 47.8)",
+          "oklch(61% 0.1474 47.8)",
+          "oklch(72% 0.1400 47.8)",
+          "oklch(84% 0.0811 47.8)",
+          "oklch(95% 0.0236 47.8)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Divider gray",
+        "canonical": "#d5dce1",
+        "tonalRamp": [
+          "oklch(15% 0.0024 238.5)",
+          "oklch(26% 0.0048 238.5)",
+          "oklch(38% 0.0074 238.5)",
+          "oklch(49% 0.0096 238.5)",
+          "oklch(61% 0.0102 238.5)",
+          "oklch(72% 0.0097 238.5)",
+          "oklch(84% 0.0056 238.5)",
+          "oklch(95% 0.0016 238.5)"
+        ]
+      },
+      "snow": {
+        "role": "neutral",
+        "displayName": "Snow",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0000 0.0)",
+          "oklch(26% 0.0000 0.0)",
+          "oklch(38% 0.0000 0.0)",
+          "oklch(49% 0.0000 0.0)",
+          "oklch(61% 0.0000 0.0)",
+          "oklch(72% 0.0000 0.0)",
+          "oklch(84% 0.0000 0.0)",
+          "oklch(95% 0.0000 0.0)"
+        ]
+      },
+      "work": {
+        "role": "neutral",
+        "displayName": "Blue-gray",
+        "canonical": "#f0f4f6",
+        "tonalRamp": [
+          "oklch(15% 0.0012 228.8)",
+          "oklch(26% 0.0024 228.8)",
+          "oklch(38% 0.0036 228.8)",
+          "oklch(49% 0.0047 228.8)",
+          "oklch(61% 0.0051 228.8)",
+          "oklch(72% 0.0048 228.8)",
+          "oklch(84% 0.0028 228.8)",
+          "oklch(95% 0.0008 228.8)"
+        ]
+      },
+      "button-ink": {
+        "role": "neutral",
+        "displayName": "Button text",
+        "canonical": "#091e30",
+        "tonalRamp": [
+          "oklch(15% 0.0102 247.1)",
+          "oklch(26% 0.0208 247.1)",
+          "oklch(38% 0.0319 247.1)",
+          "oklch(49% 0.0416 247.1)",
+          "oklch(61% 0.0442 247.1)",
+          "oklch(72% 0.0420 247.1)",
+          "oklch(84% 0.0243 247.1)",
+          "oklch(95% 0.0071 247.1)"
+        ]
+      },
+      "accent-hover": {
+        "role": "primary",
+        "displayName": "Light orange",
+        "canonical": "#ffb357",
+        "tonalRamp": [
+          "oklch(15% 0.0319 68.8)",
+          "oklch(26% 0.0653 68.8)",
+          "oklch(38% 0.1000 68.8)",
+          "oklch(49% 0.1306 68.8)",
+          "oklch(61% 0.1389 68.8)",
+          "oklch(72% 0.1320 68.8)",
+          "oklch(84% 0.0764 68.8)",
+          "oklch(95% 0.0222 68.8)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "English heading",
+        "purpose": "Use for the main English heading."
+      },
+      "display-es": {
+        "displayName": "Spanish heading",
+        "purpose": "Use for the main Spanish heading."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Use at the start of each section."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Use for service titles, project names and steps."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Use for section paragraphs."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Use for the main and secondary actions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "chat-launcher",
+        "value": "0 5px 18px #091e3029",
+        "purpose": "Separate the chat button from the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "button",
+        "value": "background-color .18s, color .18s, border-color .18s",
+        "purpose": "Change button colors on hover."
+      },
+      {
+        "name": "arrow",
+        "value": "transform .2s ease-out",
+        "purpose": "Move the arrow 2px on hover."
+      },
+      {
+        "name": "project",
+        "value": "transform .24s ease-out",
+        "purpose": "Rotate the plus sign 45 degrees when a project opens."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "0s",
+        "purpose": "Remove transitions when the visitor selects reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "1040px"
+      },
+      {
+        "name": "menu",
+        "value": "900px"
+      },
+      {
+        "name": "mobile",
+        "value": "700px"
+      },
+      {
+        "name": "narrow",
+        "value": "380px"
+      },
+      {
+        "name": "smallest",
+        "value": "350px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Main button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Open the AI assistant.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-button\" href=\"#contact\"><svg aria-hidden=\"true\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M20.5 11a8.5 8.5 0 0 1-8.5 8.5c-1.3 0-2.6-.3-3.7-.8L3.5 20l1.3-4.9a8.5 8.5 0 1 1 15.7-4.1ZM8.8 10h6.4m-6.4 3h4\"/></svg>Try our AI agent</a></div>",
+      "css": ".ds-night{padding:1rem;background:var(--night, #05192c);color:white;font-family:'Manrope Variable',sans-serif;}.ds-button{display:flex;align-items:center;justify-content:center;gap:.7rem;font-weight:750;width:fit-content;box-sizing:border-box;border-radius:8px;padding:.85rem 1.45rem;min-height:54px;line-height:1.3;transition:background-color .18s,color .18s,border-color .18s;text-decoration:none;color:inherit}.ds-button{background:var(--accent, #ff982e);color:#091e30}.ds-button:hover,.ds-button:active{background:#ffb357}.ds-button:focus-visible{outline:3px solid #e47505;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button svg{transition:none}}"
+    },
+    {
+      "name": "Work button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Go to the project list.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-button\" href=\"#clients\">See our work<svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M12 4v16m-7-7 7 7 7-7\"/></svg></a></div>",
+      "css": ".ds-night{padding:1rem;background:var(--night, #05192c);color:white;font-family:'Manrope Variable',sans-serif;}.ds-button{display:flex;align-items:center;justify-content:center;gap:.7rem;font-weight:750;width:fit-content;box-sizing:border-box;border-radius:8px;padding:.85rem 1.45rem;min-height:54px;line-height:1.3;transition:background-color .18s,color .18s,border-color .18s;text-decoration:none;color:inherit}.ds-button{border:1px solid #ffffff91;background:#05192c2b}.ds-button svg{transition:transform .2s ease-out}.ds-button:hover svg,.ds-button:active svg{transform:translateY(2px)}.ds-button:hover,.ds-button:active{color:var(--ink, #102331);background:white;border-color:white}.ds-button:focus-visible{outline:3px solid #e47505;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button svg{transition:none}}"
+    },
+    {
+      "name": "Contact button",
+      "kind": "button",
+      "refersTo": "button-contact",
+      "description": "Go to the contact section.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-button\" href=\"#contact\">Get in touch<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></a></div>",
+      "css": ".ds-night{padding:1rem;background:var(--night, #05192c);color:white;font-family:'Manrope Variable',sans-serif;}.ds-button{display:flex;align-items:center;justify-content:center;gap:.7rem;font-weight:750;width:fit-content;box-sizing:border-box;border-radius:8px;padding:.85rem 1.45rem;min-height:54px;line-height:1.3;transition:background-color .18s,color .18s,border-color .18s;text-decoration:none;color:inherit}.ds-button{border:1px solid #ffffffa1;min-height:44px;padding:.6rem 1.1rem;font-size:.92rem}.ds-button:hover,.ds-button:active{color:var(--ink, #102331);background:white;border-color:white}.ds-button:focus-visible{outline:3px solid #e47505;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-button,.ds-button svg{transition:none}}"
+    },
+    {
+      "name": "Language links",
+      "kind": "nav",
+      "refersTo": "language",
+      "description": "Show both languages and indicate the current page.",
+      "html": "<nav aria-label=\"Language\" class=\"ds-night ds-language\"><a lang=\"en\" href=\"/\" aria-current=\"page\">EN</a><span aria-hidden=\"true\">/</span><a href=\"/es/\" lang=\"es\">ES</a></nav>",
+      "css": ".ds-night{padding:1rem;background:var(--night, #05192c);color:white;font-family:'Manrope Variable',sans-serif;}.ds-language{display:flex;align-items:center;gap:.58rem;font-size:.85rem;font-weight:600;color:#97a8b8}.ds-language a{padding:.75rem 0;color:#c2ced9;text-decoration:none}.ds-language a[aria-current]{color:white;font-weight:800}.ds-language a:hover,.ds-language a:active{color:var(--accent, #ff982e)}.ds-language a:focus-visible{outline:3px solid #e47505;outline-offset:5px}"
+    },
+    {
+      "name": "Project row",
+      "kind": "custom",
+      "refersTo": "project-summary",
+      "description": "Open or close the project description.",
+      "html": "<details class=\"ds-row\" open><summary><strong>AgentLayer</strong><span>Customer support and operations</span><svg aria-hidden=\"true\" width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M4 12h16M12 4v16\"/></svg></summary><p>We build agents for ticketing and shipment tracking and connect them to ERP and CRM systems. You can try one here. Ask about Código Once or request a ticket for our team.</p></details>",
+      "css": ".ds-row{font-family:'Manrope Variable',sans-serif;background:#f0f4f6;color:var(--ink, #102331);border-block:1px solid #c2cdd4;container-type:inline-size}.ds-row summary{display:grid;grid-template-columns:41% 1fr auto;align-items:center;list-style:none;cursor:pointer;padding:1.7rem 0}.ds-row summary::-webkit-details-marker{display:none}.ds-row strong{font-size:clamp(1.3rem,1.72vw,1.65rem);font-weight:700;line-height:1.29;letter-spacing:-.025em}.ds-row span{font-weight:550;color:var(--body, #455666);padding-right:.7rem}.ds-row svg{transition:transform .24s ease-out}.ds-row[open] svg{transform:rotate(45deg);color:var(--copper, #b04d00)}.ds-row summary:hover strong,.ds-row summary:active strong{color:var(--copper, #b04d00)}.ds-row p{max-width:60ch;line-height:1.7;color:var(--body, #455666);font-size:clamp(1rem,1.19vw,1.14rem);margin:-.25rem 0 2.25rem 41%}.ds-row summary:focus-visible{outline:3px solid #e47505;outline-offset:5px}@container(max-width:700px){.ds-row summary{grid-template-columns:1fr auto;gap:.4rem;padding:1.4rem 0}.ds-row svg{grid-column:2;grid-row:1/3}.ds-row span{font-size:.9rem}.ds-row p{margin:0 0 1.3rem}}@media(prefers-reduced-motion:reduce){.ds-row svg{transition:none}}"
+    },
+    {
+      "name": "Project link",
+      "kind": "custom",
+      "refersTo": "project-link",
+      "description": "Open the project website.",
+      "html": "<a class=\"ds-link\" href=\"https://agentlayer.cl\">Visit AgentLayer<svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.8\"><path d=\"M5 19 19 5M6 5h13v13\"/></svg></a>",
+      "css": ".ds-link{font-family:'Manrope Variable',sans-serif;display:flex;align-items:center;justify-content:center;gap:.55rem;font-weight:750;width:fit-content;padding:.4rem 0;text-decoration:none;color:var(--ink, #102331)}.ds-link svg{transition:transform .2s ease-out}.ds-link:hover,.ds-link:active{color:var(--copper, #b04d00)}.ds-link:hover svg,.ds-link:active svg{transform:translate(2px,-2px)}.ds-link:focus-visible{outline:3px solid #e47505;outline-offset:5px}@media(prefers-reduced-motion:reduce){.ds-link svg{transition:none}}"
+    },
+    {
+      "name": "Chat button",
+      "kind": "button",
+      "refersTo": "chat-launcher",
+      "description": "Open the AgentLayer chat panel.",
+      "html": "<button class=\"ds-chat\" type=\"button\" aria-label=\"Chat with our AI assistant\"><svg aria-hidden=\"true\" width=\"25\" height=\"25\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\"><path d=\"M4 5h16v12H8l-4 3z\"/></svg></button>",
+      "css": ".ds-chat{border:0;border-radius:50%;width:56px;height:56px;display:grid;place-items:center;color:var(--ink, #102331);background:var(--accent, #ff982e);cursor:pointer;box-shadow:0 5px 18px #091e3029}.ds-chat:hover,.ds-chat:active{background:var(--accent, #ff982e)}.ds-chat:focus-visible{outline:3px solid #2169a8;outline-offset:2px}@media(max-width:700px){.ds-chat{width:48px;height:48px}.ds-chat svg{width:23px;height:23px}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Andes at dusk",
+    "overview": "The orange slash in the logo matches the light on the summit of the Andes. Use this orange for the main button.\n\nKeep the white heading over the dark sky. Below the image, use white space and thin lines to separate the projects and steps.",
+    "keyCharacteristics": [
+      "A bright summit to the right of the heading on wide screens.",
+      "A row of project logos on white.",
+      "Two-digit step numbers and line icons with copper details."
+    ],
+    "rules": [
+      {
+        "name": "The Contrast Rule",
+        "body": "Use dark text on orange buttons. Use white headings on dark blue backgrounds.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do check the heading and buttons in both languages.",
+      "Do keep the keyboard focus outline visible around links and buttons."
+    ],
+    "donts": [
+      "Don't stretch the logo or change the color of the slash.",
+      "Don't use smooth scrolling or transitions when the visitor selects reduced motion."
+    ]
+  }
+}

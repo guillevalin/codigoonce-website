@@ -1,16 +1,13 @@
 ---
 import { t, type Lang } from '../i18n/content';
-
-interface Props {
-  lang: Lang;
-}
-
+import Icon from './Icon.astro';
+interface Props { lang: Lang }
 const { lang } = Astro.props;
-const f = t[lang].footer;
-const year = new Date().getFullYear();
 ---
-
-<footer class="footer container">
-  <p>{f.tagline}</p>
-  <p>© {year} {f.copy}</p>
+<footer>
+  <div class="wrap">
+    <img src="/brand/logo-reverse.svg" class="wordmark" width="407" height="56" alt="Código Once"/>
+    <span>© {new Date().getFullYear()} Código Once SpA</span>
+    <a href="#top">{t[lang].nav.top}<Icon name="up" size={16}/></a>
+  </div>
 </footer>

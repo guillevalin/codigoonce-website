@@ -1,25 +1,31 @@
 ---
 import { t, type Lang } from '../i18n/content';
-
-interface Props {
-  lang: Lang;
-}
-
+interface Props { lang: Lang }
 const { lang } = Astro.props;
 const s = t[lang].services;
 ---
-
-<section id="services">
-  <div class="container">
-    <span class="section-label">{s.label}</span>
-    <h2 class="section-title">{s.title}</h2>
-    <div class="services-grid">
-      {s.items.map((item) => (
-        <article class="service-card">
-          <h3>{item.title}</h3>
-          <p>{item.copy}</p>
-        </article>
-      ))}
-    </div>
+<section class="wrap section" id="services">
+  <h2>{s.title}</h2>
+  <div class="use-cases">
+    {s.items.map(({title, copy, icon}) => (
+      <article>
+        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+          {icon === 'support' && <>
+            <path d="M28 27H15l-9 7V8h29v12M14 15h12m-12 5h7" />
+            <path d="M25 25h17v17l-6-5H25z" stroke="var(--copper)" />
+          </>}
+          {icon === 'orders' && <>
+            <path d="m24 4 17 9v20l-17 10-17-10V13l17-9Zm0 39V23L7 13m17 10 17-10" />
+            <path d="m16 9 16 9v9" stroke="var(--copper)" />
+          </>}
+          {icon === 'knowledge' && <>
+            <path d="M20 38H7V6h25v10m-18-2h11m-11 6h5" />
+            <circle cx="30" cy="29" r="8" /><path d="m36 35 7 7" stroke="var(--copper)" />
+          </>}
+        </svg>
+        <h3>{title}</h3>
+        <p>{copy}</p>
+      </article>
+    ))}
   </div>
 </section>

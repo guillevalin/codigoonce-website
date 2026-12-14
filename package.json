@@ -11,6 +11,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
     "astro": "^5.0.0"
   }
 }
