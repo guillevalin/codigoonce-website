@@ -1,8 +1,6 @@
 export type Lang = 'en' | 'es';
 
 export const email = 'contacto@codigoonce.com';
-export const founder = 'https://guillermovalin.com';
-export const linkedin = 'https://www.linkedin.com/in/guillermovalin/';
 
 export const projects = [
   { id: 'agentlayer', name: 'AgentLayer', url: 'https://agentlayer.cl' },
@@ -46,7 +44,6 @@ export const t = {
         dcspark: ['Cloud infrastructure and deployments', 'For dcSpark’s work on Shinkai, we set up automated tests and deployments with GitHub Actions. We used Docker, Google Cloud Run and Cloudflare Workers to deploy the services.'],
         modelhum: ['Communication between AI agents', 'We worked on Modelhum, which lets agents on separate computers communicate directly. For example, you can ask an agent on your laptop to check a build on another computer without copying messages between sessions.'],
         'midnight-city': ['A persistent city for AI agents', 'We worked on Midnight City, a simulation where you direct an AI agent. The city keeps running after you sign out. Your agent can gather resources, work and trade with other characters.'],
-        threshold: ['A running coach', 'Threshold is our founder’s personal project. It uses workouts from Strava and recovery data from Oura to suggest how to adjust the next training session.'],
       },
     },
     how: {
@@ -60,8 +57,6 @@ export const t = {
     about: {
       title: 'About Código Once',
       body: 'We’re a small engineering team based in Santiago, Chile. We can work alongside your developers or take care of the project from design through deployment.',
-      experience: 'Our founder, Guillermo Valin, led product and engineering at Cotalker. His earlier work includes banking, retail, logistics and publishing projects for BCI, COPEC, Megamedia and El Mercurio.',
-      profile: 'More about Guillermo',
     },
     contact: {
       title: 'What would you like to automate?',
@@ -109,7 +104,6 @@ export const t = {
         dcspark: ['Infraestructura y despliegues', 'Para el trabajo de dcSpark en Shinkai, automatizamos las pruebas y los despliegues con GitHub Actions. Implementamos los servicios con Docker, Google Cloud Run y Cloudflare Workers.'],
         modelhum: ['Comunicación entre agentes de IA', 'Trabajamos en Modelhum, que permite comunicar agentes en distintos equipos. Por ejemplo, desde tu computador puedes pedirle a un agente que revise una compilación en otro equipo sin copiar mensajes de una sesión a otra.'],
         'midnight-city': ['Una ciudad para agentes de IA', 'Trabajamos en Midnight City, una simulación donde tú le das instrucciones a un agente. La ciudad sigue funcionando cuando te desconectas. Tu agente puede recolectar recursos, trabajar y comerciar con otros personajes.'],
-        threshold: ['Entrenador de running', 'Threshold es un proyecto personal de nuestro fundador. Usa tus entrenamientos de Strava y datos de recuperación de Oura para sugerirte cómo ajustar la próxima sesión.'],
       },
     },
     how: {
@@ -123,8 +117,6 @@ export const t = {
     about: {
       title: 'Sobre Código Once',
       body: 'Somos un equipo de ingeniería en Santiago de Chile. Podemos trabajar con tus desarrolladores o hacernos cargo del proyecto desde el diseño hasta la puesta en producción.',
-      experience: 'Guillermo Valin, fundador de Código Once, lideró las áreas de Producto e Ingeniería en Cotalker. Ha trabajado en proyectos de banca, retail, logística y medios para BCI, COPEC, Megamedia y El Mercurio.',
-      profile: 'Más sobre Guillermo',
     },
     contact: {
       title: '¿Qué te gustaría automatizar?',

@@ -1,19 +1,10 @@
 ---
-import { founder, linkedin, t, type Lang } from '../i18n/content';
-import Icon from './Icon.astro';
+import { t, type Lang } from '../i18n/content';
 interface Props { lang: Lang }
 const { lang } = Astro.props;
 const a = t[lang].about;
 ---
 <section class="wrap section about" id="about">
-  <div class="portrait"><img src="/images/guillermo-valin.webp" width="960" height="960" alt="Guillermo Valin" loading="lazy" /></div>
-  <div>
-    <h2>{a.title}</h2>
-    <p>{a.body}</p>
-    <p id="industries">{a.experience}</p>
-    <div class="actions">
-      <a href={founder + (lang === 'es' ? '/es/' : '/')} class="text-link">{a.profile}<Icon name="diagonal" size={16}/></a>
-      <a href={linkedin} class="text-link">LinkedIn<Icon name="diagonal" size={16}/></a>
-    </div>
-  </div>
+  <h2>{a.title}</h2>
+  <p>{a.body}</p>
 </section>

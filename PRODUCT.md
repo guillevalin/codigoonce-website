@@ -22,7 +22,7 @@ The Astro site has English and Spanish routes on Cloudflare Pages. Visitors can 
 Both supplied logos use two code brackets and an orange slash. Use Código Once on the web and Código Once SpA in the legal footer.
 
 ## Evidence on Hand
-The existing site documents the work with dcSpark on Shinkai, AgentLayer, Midnight City and Threshold. The owner also identifies Modelhum as a project. Separate founder experience from company engagements. Do not infer commercial results or endorsements from product pages.
+The company portfolio covers AgentLayer, Shinkai, dcSpark, Modelhum and Midnight City. Keep the About section focused on the team. Do not infer commercial results or endorsements from product pages.
 
 ## Product Principles
 - Use concrete descriptions of engineering work.

@@ -4,9 +4,9 @@ Astro generates English at `/` and Spanish at `/es/`. Run `npm ci`, then `npm ru
 
 ## Content and brand
 
-Edit both locales in `src/i18n/content.ts`. The logos link to matching project descriptions. Each project ID must match its SVG name in `public/projects` and the keys in both translations. Threshold has no live link.
+Edit both locales in `src/i18n/content.ts`. The logos link to matching project descriptions. Each project ID must match its SVG name in `public/projects` and the keys in both translations.
 
-The full wordmarks and square badge are in `public/brand`. Use `public/favicon.svg` for the mark alone. The Andes illustration was generated for the brand. The portrait comes from the AgentLayer team page. Project marks come from the corresponding project websites.
+The full wordmarks and square badge are in `public/brand`. Use `public/favicon.svg` for the mark alone. The Andes illustration was generated for the brand. Project marks come from the corresponding project websites.
 
 ## AgentLayer
 

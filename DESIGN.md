@@ -48,7 +48,6 @@ typography:
     lineHeight: 1.3
 rounded:
   button: "8px"
-  portrait: "12px"
 spacing:
   gutter: "clamp(1.4rem, 7.3vw, 9rem)"
   section: "clamp(4.5rem, 7.8vw, 8rem)"
@@ -132,7 +131,7 @@ Center the content in a column no wider than `81rem`. Use three columns for serv
 | --- | --- |
 | 1040px | Set side margins to `5vw`. Reduce the width of the header logo to 156px. |
 | 900px | Use the menu button. Put the work and process headings above their text. |
-| 700px | Show `andes-small.webp` below the buttons. Wrap the project logos. Stack the services and the founder section. |
+| 700px | Show `andes-small.webp` below the buttons. Wrap the project logos. Stack the services. |
 | 380px | Reduce the space between the main buttons. |
 | 350px | Hide the icons in the main buttons. Keep both labels. |
 
@@ -142,7 +141,7 @@ Keep the sections flat. Use a dark gradient behind the heading and location labe
 
 ## Shapes
 
-Use rounded corners on buttons and the square portrait. Keep section edges straight. Use 1px lines between project rows and between steps.
+Use rounded corners on buttons. Keep section edges straight. Use 1px lines between project rows and between steps.
 
 ## Components
 
