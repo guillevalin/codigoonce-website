@@ -60,7 +60,7 @@ export const t = {
     about: {
       title: 'About Código Once',
       body: 'We’re a small engineering team based in Santiago, Chile. We can work alongside your developers or take care of the project from design through deployment.',
-      experience: 'Guillermo Valin, our founder, has led product and engineering teams. He’s worked on projects in banking, retail, logistics and media.',
+      experience: 'Our founder, Guillermo Valin, led product and engineering at Cotalker. His earlier work includes banking, retail, logistics and publishing projects for BCI, COPEC, Megamedia and El Mercurio.',
       profile: 'More about Guillermo',
     },
     contact: {
@@ -123,7 +123,7 @@ export const t = {
     about: {
       title: 'Sobre Código Once',
       body: 'Somos un equipo de ingeniería en Santiago de Chile. Podemos trabajar con tus desarrolladores o hacernos cargo del proyecto desde el diseño hasta la puesta en producción.',
-      experience: 'Guillermo Valin, fundador de Código Once, ha liderado equipos de producto e ingeniería y ha trabajado en proyectos de banca, retail, logística y medios.',
+      experience: 'Guillermo Valin, fundador de Código Once, lideró las áreas de Producto e Ingeniería en Cotalker. Ha trabajado en proyectos de banca, retail, logística y medios para BCI, COPEC, Megamedia y El Mercurio.',
       profile: 'Más sobre Guillermo',
     },
     contact: {
